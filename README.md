@@ -86,9 +86,7 @@ My goal is to become a strong software engineer with solid fundamentals and the 
 
 - Git & GitHub
 - Visual Studio Code
-- IntelliJ IDEA
 - Postman
-- Linux
 - Docker (Exploring)
 
 ### Computer Science Fundamentals
